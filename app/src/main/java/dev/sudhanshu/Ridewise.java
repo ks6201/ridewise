@@ -59,7 +59,7 @@ public class Ridewise {
 
         Location pickupLocation = new Location(
                 "9th Street",
-        37.7765,
+                37.7765,
                 -122.4172
         );
 
